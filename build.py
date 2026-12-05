@@ -256,6 +256,7 @@ def page(title, body, base="", desc=TAGLINE, active="", body_class="", extra_hea
 {extra_head}
 </head>
 <body class="{body_class}" data-base="{base}">
+<script src="https://spsolutions.tech/sp-bar.js"></script>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-inner">
